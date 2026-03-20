@@ -1,0 +1,110 @@
+{
+  "name": "remote-proxy-control",
+  "displayName": "Remote Proxy Control",
+  "description": "Configure temporary sing-box proxy acceleration on the current Remote-SSH server from VS Code.",
+  "version": "0.1.0",
+  "publisher": "local",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.95.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "remote-ssh",
+    "proxy",
+    "sing-box",
+    "vpn",
+    "ssh"
+  ],
+  "extensionKind": [
+    "workspace"
+  ],
+  "activationEvents": [
+    "onStartupFinished",
+    "onView:remoteProxyControl.sidebar"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "remoteProxyControl",
+          "title": "Remote Proxy",
+          "icon": "media/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "remoteProxyControl": [
+        {
+          "id": "remoteProxyControl.sidebar",
+          "name": "Control Panel",
+          "type": "webview"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "remoteProxyControl.importSubscription",
+        "title": "Remote Proxy: Import Subscription"
+      },
+      {
+        "command": "remoteProxyControl.installAndEnable",
+        "title": "Remote Proxy: Install and Enable"
+      },
+      {
+        "command": "remoteProxyControl.enable",
+        "title": "Remote Proxy: Enable"
+      },
+      {
+        "command": "remoteProxyControl.disable",
+        "title": "Remote Proxy: Disable"
+      },
+      {
+        "command": "remoteProxyControl.refreshStatus",
+        "title": "Remote Proxy: Refresh Status"
+      },
+      {
+        "command": "remoteProxyControl.showLogs",
+        "title": "Remote Proxy: Show Logs"
+      },
+      {
+        "command": "remoteProxyControl.exportNode",
+        "title": "Remote Proxy: Export Node"
+      }
+    ],
+    "configuration": {
+      "title": "Remote Proxy Control",
+      "properties": {
+        "remoteProxyControl.heartbeatIntervalSeconds": {
+          "type": "number",
+          "default": 60,
+          "minimum": 15,
+          "description": "How often the extension refreshes the remote heartbeat and status."
+        },
+        "remoteProxyControl.remoteRoot": {
+          "type": "string",
+          "default": "~/.remote-proxy-control",
+          "description": "Base directory used by the remote agent."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "clean": "powershell -NoProfile -Command \"if (Test-Path dist) { Remove-Item dist -Recurse -Force }\"",
+    "build": "tsc -p ./",
+    "watch": "tsc -w -p ./",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.14",
+    "@types/vscode": "^1.95.0",
+    "@vscode/vsce": "^3.2.2",
+    "typescript": "^5.8.2"
+  },
+  "dependencies": {
+    "yaml": "^2.7.0"
+  }
+}
