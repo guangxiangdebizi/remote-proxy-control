@@ -1,0 +1,66 @@
+<svg width="1280" height="640" viewBox="0 0 1280 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="170" y1="68" x2="1121" y2="584" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B132B"/>
+      <stop offset="0.45" stop-color="#102A43"/>
+      <stop offset="1" stop-color="#1B4332"/>
+    </linearGradient>
+    <linearGradient id="card" x1="279" y1="123" x2="986" y2="503" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1C2541" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#081018" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="842" y1="171" x2="1034" y2="413" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2EC4B6"/>
+      <stop offset="1" stop-color="#7BD389"/>
+    </linearGradient>
+    <filter id="blur" x="769" y="99" width="340" height="378" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="640" rx="36" fill="url(#bg)"/>
+  <circle cx="1099" cy="85" r="212" fill="#2EC4B6" fill-opacity="0.1"/>
+  <circle cx="170" cy="591" r="190" fill="#7BD389" fill-opacity="0.09"/>
+  <g opacity="0.25">
+    <path d="M0 97H1280" stroke="white" stroke-opacity="0.1"/>
+    <path d="M0 183H1280" stroke="white" stroke-opacity="0.08"/>
+    <path d="M0 269H1280" stroke="white" stroke-opacity="0.08"/>
+    <path d="M0 355H1280" stroke="white" stroke-opacity="0.08"/>
+    <path d="M0 441H1280" stroke="white" stroke-opacity="0.08"/>
+    <path d="M0 527H1280" stroke="white" stroke-opacity="0.08"/>
+  </g>
+  <rect x="96" y="92" width="1088" height="456" rx="28" fill="url(#card)" stroke="white" stroke-opacity="0.08"/>
+  <rect x="126" y="122" width="508" height="42" rx="21" fill="white" fill-opacity="0.06"/>
+  <text x="152" y="149" fill="#7BD389" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">REMOTE-SSH FIRST</text>
+  <text x="126" y="236" fill="white" font-family="Georgia, 'Times New Roman', serif" font-size="66" font-weight="700">Remote Proxy</text>
+  <text x="126" y="312" fill="white" font-family="Georgia, 'Times New Roman', serif" font-size="66" font-weight="700">Control</text>
+  <text x="129" y="376" fill="#C9D6DF" font-family="Segoe UI, Arial, sans-serif" font-size="28">
+    Configure sing-box acceleration directly on the current
+  </text>
+  <text x="129" y="416" fill="#C9D6DF" font-family="Segoe UI, Arial, sans-serif" font-size="28">
+    Remote-SSH server from VS Code.
+  </text>
+  <text x="129" y="487" fill="#8EA8C3" font-family="Segoe UI, Arial, sans-serif" font-size="22">
+    Import subscription • Install agent • Enable proxy • Check logs
+  </text>
+  <g filter="url(#blur)">
+    <rect x="817" y="147" width="244" height="282" rx="28" fill="#2EC4B6" fill-opacity="0.17"/>
+  </g>
+  <rect x="790" y="122" width="292" height="336" rx="28" fill="#0E1726" stroke="white" stroke-opacity="0.08"/>
+  <rect x="816" y="152" width="154" height="24" rx="12" fill="#1F3B4D"/>
+  <text x="832" y="170" fill="#DDF7F3" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600">Current Server</text>
+  <rect x="816" y="196" width="238" height="72" rx="18" fill="#101E2A"/>
+  <text x="834" y="222" fill="#8EA8C3" font-family="Segoe UI, Arial, sans-serif" font-size="13">Host</text>
+  <text x="834" y="247" fill="white" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700">tokyocloud</text>
+  <text x="834" y="267" fill="#7BD389" font-family="Segoe UI, Arial, sans-serif" font-size="13">ssh-remote</text>
+  <rect x="816" y="288" width="238" height="76" rx="18" fill="#101E2A"/>
+  <text x="834" y="313" fill="#8EA8C3" font-family="Segoe UI, Arial, sans-serif" font-size="13">Environment</text>
+  <rect x="834" y="328" width="89" height="22" rx="11" fill="#113B37"/>
+  <text x="850" y="343" fill="#7BD389" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">install-ready</text>
+  <rect x="932" y="328" width="88" height="22" rx="11" fill="#163048"/>
+  <text x="951" y="343" fill="#B8D8F8" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">agent ready</text>
+  <rect x="816" y="384" width="238" height="48" rx="18" fill="url(#accent)"/>
+  <text x="854" y="414" fill="#06231D" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="800">Install And Enable</text>
+  <circle cx="118" cy="576" r="6" fill="#2EC4B6"/>
+  <circle cx="144" cy="576" r="6" fill="#7BD389"/>
+  <circle cx="170" cy="576" r="6" fill="#8EA8C3"/>
+</svg>
