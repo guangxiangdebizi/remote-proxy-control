@@ -5,6 +5,14 @@
   "version": "0.1.0",
   "publisher": "local",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/guangxiangdebizi/remote-proxy-control.git"
+  },
+  "homepage": "https://github.com/guangxiangdebizi/remote-proxy-control",
+  "bugs": {
+    "url": "https://github.com/guangxiangdebizi/remote-proxy-control/issues"
+  },
   "engines": {
     "vscode": "^1.95.0"
   },
